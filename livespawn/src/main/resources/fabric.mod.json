@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "livespawn",
+  "version": "${version}",
+  "name": "LiveSpawn",
+  "description": "Eventos de Kick y TikTok LIVE convertidos en acciones de Minecraft.",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.livespawn.LiveSpawn"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
